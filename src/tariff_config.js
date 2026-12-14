@@ -4,6 +4,7 @@ const TARIFF_CONFIG = {
   maxParcelWeightKg: 50,
   vatPercent: 20,
   fuelSurchargePercent: 5,
+  insuranceRatePercent: 2,
 };
 
 module.exports = { TARIFF_CONFIG };
