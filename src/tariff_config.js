@@ -1,7 +1,7 @@
 const TARIFF_CONFIG = {
   currency: 'RUB',
   minDeliveryCostRub: 200,
-  maxParcelWeightKg: 25,
+  maxParcelWeightKg: 50,
   vatPercent: 20,
 };
 
