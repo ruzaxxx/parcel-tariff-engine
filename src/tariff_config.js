@@ -3,6 +3,7 @@ const TARIFF_CONFIG = {
   minDeliveryCostRub: 180,
   maxParcelWeightKg: 50,
   vatPercent: 20,
+  fuelSurchargePercent: 5,
 };
 
 module.exports = { TARIFF_CONFIG };
