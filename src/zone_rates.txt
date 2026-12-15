@@ -4,3 +4,4 @@ zone3=240
 zone4=300
 zone5=360
 zone6=90
+zone7=480
