@@ -7,3 +7,4 @@ zone6=90
 zone7=480
 zone8=540
 zone9=600
+zone10=660
